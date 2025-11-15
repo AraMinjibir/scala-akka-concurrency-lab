@@ -2,6 +2,6 @@
 <project version="4">
   <component name="ScalaCompilerConfiguration">
     <option name="separateProdTestSources" value="true" />
-    <profile name="sbt 1" modules="scala,scala.main,scala.test" />
+    <profile name="sbt 1" modules="scala,scala-akka-concurrency-lab,scala-akka-concurrency-lab.main,scala-akka-concurrency-lab.test,scala.main,scala.test" />
   </component>
 </project>
